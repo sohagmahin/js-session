@@ -12,6 +12,7 @@ console.log("--- Example 1: Basic async/await ---");
 
 async function fetchData() {
   const result = await Promise.resolve("Async data");
+
   console.log(result);
   return result;
 }

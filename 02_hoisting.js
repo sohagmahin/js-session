@@ -10,29 +10,37 @@
 // ========== Example 1: var and function hoisting ==========
 console.log("--- Example 1: var and function hoisting ---");
 
-console.log(x); // undefined (var is hoisted)
-var x = 5;
-console.log(x); // 5
+// console.log(x);
+// var x = 5;
+// console.log(x);
 
-sayHi(); // Works! Function declaration is hoisted with body
-function sayHi() {
-  console.log("Hi from hoisted function!");
-}
+var x;
+console.log(x);
+x = 5;
+console.log(x);
+
+// sayHi();
+// function sayHi() {
+//   console.log("x is", x);
+// }
+
+// x = 20;
+// sayHi();
 
 // ========== Example 2: let/const and TDZ ==========
-console.log("\n--- Example 2: let/const Temporal Dead Zone ---");
+// console.log("\n--- Example 2: let/const Temporal Dead Zone ---");
 
-// console.log(y); // ReferenceError: Cannot access 'y' before initialization
-let y = 10;
-console.log(y); // 10
+// // console.log(y);
+// let y = 10;
+// console.log(y);
 
-// console.log(z); // ReferenceError: Cannot access 'z' before initialization
-const z = 20;
-console.log(z); // 20
+// // console.log(z);
+// const z = 20;
+// console.log(z); // 20
 
-// Function expression (not declaration) - not hoisted
-// greet(); // TypeError: greet is not a function
-var greet = function () {
-  console.log("Function expression - not hoisted");
-};
-greet(); // Works here
+// // Function expression (not declaration) - not hoisted
+// // greet(); // TypeError: greet is not a function
+// var greet = function () {
+//   console.log("Function expression - not hoisted");
+// };
+// greet(); // Works here

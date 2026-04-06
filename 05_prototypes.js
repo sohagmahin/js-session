@@ -1,39 +1,47 @@
-/**
- * TOPIC: Prototypes
- *
- * Every object has a __proto__ (internal prototype) pointing to its constructor's .prototype
- * Prototype chain: object -> constructor.prototype -> Object.prototype -> null
- * Used for inheritance - methods/props on prototype are shared by all instances
- */
+// class Person {
+//   constructor(first, last, age) {
+//     this.firstName = first;
+//     this.lastName = last;
+//     this.age = age;
+//   }
+//   fullName() {
+//     return this.firstName + " " + this.lastName;
+//   }
+// }
 
-// ========== Example 1: Prototype chain and inheritance ==========
-console.log("--- Example 1: Prototype chain ---");
-
-function Animal(name) {
-  this.name = name;
+function Person(first, last, age) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.fullName = function () {
+    return this.firstName + " " + this.lastName;
+  };
 }
-Animal.prototype.speak = function () {
-  console.log(`${this.name} makes a sound`);
+
+Person.prototype.String = function () {
+  return "Bangladesh";
 };
 
-const dog = new Animal("Rex");
-dog.speak(); // "Rex makes a sound"
-console.log(dog.__proto__ === Animal.prototype); // true
-console.log(Animal.prototype.__proto__ === Object.prototype); // true
+// const person1 = new Person("John", "Doe", 30);
+// const person2 = new Person("Jane", "Smith", 25);
 
-// ========== Example 2: Shared prototype methods ==========
-console.log("\n--- Example 2: Shared prototype ---");
+// console.log(person1.fullName());
+// console.log(person2.fullName());
 
-function Person(name) {
-  this.name = name;
-}
-Person.prototype.greet = function () {
-  return `Hi, I'm ${this.name}`;
+// Person.prototype.country = "Bangladesh";
+
+// console.dir(Person);
+
+// console.log(person1.country);
+
+// console.log(Person.prototype);
+// console.log(person1);
+// console.log(person1.country);
+
+const list = new String("Hello");
+
+String.prototype.toUpperCase = function () {
+  return "Bangladesh";
 };
-
-const alice = new Person("Alice");
-const bob = new Person("Bob");
-
-console.log(alice.greet()); // "Hi, I'm Alice"
-console.log(bob.greet()); // "Hi, I'm Bob"
-console.log(alice.greet === bob.greet); // true - same function, shared via prototype
+// console.dir(list);
+// console.log(list.toUpperCase());

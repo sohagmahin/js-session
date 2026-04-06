@@ -7,7 +7,7 @@
  */
 
 // ========== Example 1: Scope - var vs let/const ==========
-console.log("--- Example 1: Scope differences ---");
+// console.log("--- Example 1: Scope differences ---");
 
 if (true) {
   var varScoped = "I am a var scoped variable";
@@ -15,8 +15,8 @@ if (true) {
   const constScoped = "I am a const scoped variable";
 }
 console.log(varScoped);
-// console.log(letScoped);
-// console.log(constScoped);
+console.log(letScoped);
+console.log(constScoped);
 
 // ========== Example 2: Reassignment and redeclaration ==========
 console.log("\n--- Example 2: Reassignment & redeclaration ---");

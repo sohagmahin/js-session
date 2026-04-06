@@ -7,21 +7,20 @@
  */
 
 // ========== Example 1: Synchronous - blocking order ==========
-console.log("--- Example 1: Synchronous execution ---");
+// console.log("--- Example 1: Synchronous execution ---");
 
-console.log("1. Start");
-console.log("2. Middle");
-console.log("3. End");
+// console.log("1. Start");
+// console.log("2. Middle");
+// console.log("3. End");
 // Output order: 1, 2, 3 - exactly as written
 
 // ========== Example 2: Asynchronous - setTimeout defers execution ==========
-console.log("\n--- Example 2: Asynchronous with setTimeout ---");
+// console.log("\n--- Example 2: Asynchronous with setTimeout ---");
 
-console.log("A. First");
+console.log("Task 1");
+
 setTimeout(() => {
-  console.log("C. Third - runs after 0ms delay (moved to callback queue)");
-}, 0);
-console.log("B. Second");
+  console.log("Task 2");
+}, 2000);
 
-// Output: A, B, C - setTimeout callback runs after sync code, even with 0ms
-// Event loop: call stack empties -> then runs microtasks -> then callback queue
+console.log("Task 3");

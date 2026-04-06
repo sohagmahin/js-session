@@ -1,0 +1,8 @@
+JavaScript Creation (1995) by Brendan Eich at netscape.
+
+
+Original Names: 
+
+Mocha
+LiveScript
+JavaScript (final name)
